@@ -10,6 +10,7 @@
 - جرد خط الأساس يثبت وجود `87` مهارة ومعرّفاتها وإصداراتها وحالاتها المعلنة؛ ولا يثبت تأهيلها السلوكي: [ARD-P1-03.md](ARD-P1-03.md) و[baseline-inventory.json](../campaign-control/manifests/baseline-inventory.json).
 - تقرير `QD-04` يسجل نتائج السيناريوهات A/B/C والحالات السلبية، ويحدد غياب معرّفات المهارات الدقيقة في B/C والتباين في عدد مهارات A ضمن `FQF-L1-01` و`FQF-L1-03`: [QD-04-l1-qualification-report.md](../campaign-control/manifests/QD-04-l1-qualification-report.md).
 - اعتمدت `QA` بوابة `G3` بحالة `PASS_WITH_LIMITATIONS`؛ وتبقى ملاحظات `FQF-L1-01`–`FQF-L1-04` محفوظة: [G3-approval-minutes.md](../campaign-control/approvals/G3-approval-minutes.md).
+- فُحص مجلد العمل الخارجي الذي أشار إليه مالك الحملة قراءةً فقط؛ المتاح فيه خط الأساس وموجزات/حزم سيناريوهات `P4`، ولم يُعثر ضمنه على سجلات جلسات `L1` الخام أو ملفات `FQE-*`.
 
 ## ما يمنع اعتماد العينة
 
